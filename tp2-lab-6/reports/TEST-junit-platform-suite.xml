@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="JUnit Platform Suite" tests="0" skipped="0" failures="0" errors="0" time="0" hostname="QuantumShell" timestamp="2026-05-04T01:10:41">
+<properties>
+<property name="file.encoding" value="UTF-8"/>
+<property name="file.separator" value="\"/>
+<property name="java.class.path" value="lib/junit-platform-console-standalone.jar"/>
+<property name="java.class.version" value="68.0"/>
+<property name="java.home" value="C:\Program Files\Java\jdk-24"/>
+<property name="java.io.tmpdir" value="C:\Users\MSICYB~1\AppData\Local\Temp\"/>
+<property name="java.library.path" value="C:\Program Files\Java\jdk-24\bin;C:\WINDOWS\Sun\Java\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\Program Files\WindowsApps\Microsoft.PowerShell_7.6.1.0_x64__8wekyb3d8bbwe;c:\Users\MSI CYBORG 14\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\debugCommand;c:\Users\MSI CYBORG 14\AppData\Roaming\Code\User\globalStorage\github.copilot-chat\copilotCli;C:\Program Files\WindowsApps\Microsoft.PowerShell_7.6.1.0_x64__8wekyb3d8bbwe;C:\Program Files\Common Files\Oracle\Java\javapath;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64_win\compiler;C:\Program Files (x86)\Common Files\Intel\Shared Libraries\redist\intel64\compiler;C:\Program Files (x86)\VMware\VMware Workstation\bin\;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0\;C:\WINDOWS\System32\OpenSSH\;C:\Program Files (x86)\NVIDIA Corporation\PhysX\Common;C:\Program Files\dotnet\;C:\Users\MSI CYBORG 14\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Program Files\NVIDIA Corporation\NVIDIA App\NvDLISR;C:\Users\MSI CYBORG 14\profile\repos\zig;C:\Program Files\Git\cmd;C:\Program Files\Go\bin;C:\Program Files\GitHub CLI\;C:\Program Files\nodejs\;C:\Program Files\CMake\bin;C:\Program Files\Neovim\bin;C:\Program Files\Docker\Docker\resources\bin;C:\Users\MSI CYBORG 14\.local\bin;C:\Users\MSI CYBORG 14\AppData\Local\Programs\oh-my-posh\bin\;C:\Users\MSI CYBORG 14\AppData\Local\Programs\Python\Python313\Scripts\;C:\Users\MSI CYBORG 14\AppData\Local\Programs\Python\Python313\;C:\Users\MSI CYBORG 14\AppData\Local\pnpm;C:\Users\MSI CYBORG 14\AppData\Local\Microsoft\WindowsApps;C:\Users\MSI CYBORG 14\AppData\Local\Programs\Microsoft VS Code\bin;C:\Users\MSI CYBORG 14\AppData\Local\JetBrains\Toolbox\scripts;C:\Users\MSI CYBORG 14\AppData\Local\nvm;C:\nvm4w\nodejs;C:\Users\MSI CYBORG 14\AppData\Local\Microsoft\WindowsApps;C:\Users\MSI CYBORG 14\dev\flutter\bin;C:\Users\MSI CYBORG 14\dev\apache-maven\bin;C:\Users\MSI CYBORG 14\AppData\Local\gitkraken\bin;C:\Users\MSI CYBORG 14\.dotnet\tools;C:\Users\MSI CYBORG 14\AppData\Local\Programs\Antigravity\bin;C:\Users\MSI CYBORG 14\AppData\Local\Microsoft\WinGet\Links;C:\Users\MSI CYBORG 14\go\bin;C:\Users\MSI CYBORG 14\AppData\Roaming\npm;C:\Users\MSI CYBORG 14\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.5_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\MSI CYBORG 14\composer;C:\Users\MSI CYBORG 14\AppData\Roaming\Composer\vendor\bin;C:\Users\MSI CYBORG 14\AppData\Local\Microsoft\WinGet\Packages\PHP.PHP.8.3_Microsoft.Winget.Source_8wekyb3d8bbwe;C:\Users\MSI CYBORG 14\AppData\Local\ComposerSetup\bin;C:\Users\MSI CYBORG 14\AppData\Local\Programs\Ollama;c:\Users\MSI CYBORG 14\.vscode\extensions\vscjava.vscode-java-debug-0.59.0\bundled\scripts\noConfigScripts;."/>
+<property name="java.runtime.name" value="Java(TM) SE Runtime Environment"/>
+<property name="java.runtime.version" value="24.0.2+12-54"/>
+<property name="java.specification.name" value="Java Platform API Specification"/>
+<property name="java.specification.vendor" value="Oracle Corporation"/>
+<property name="java.specification.version" value="24"/>
+<property name="java.vendor" value="Oracle Corporation"/>
+<property name="java.vendor.url" value="https://java.oracle.com/"/>
+<property name="java.vendor.url.bug" value="https://bugreport.java.com/bugreport/"/>
+<property name="java.version" value="24.0.2"/>
+<property name="java.version.date" value="2025-07-15"/>
+<property name="java.vm.compressedOopsMode" value="Zero based"/>
+<property name="java.vm.info" value="mixed mode, sharing"/>
+<property name="java.vm.name" value="Java HotSpot(TM) 64-Bit Server VM"/>
+<property name="java.vm.specification.name" value="Java Virtual Machine Specification"/>
+<property name="java.vm.specification.vendor" value="Oracle Corporation"/>
+<property name="java.vm.specification.version" value="24"/>
+<property name="java.vm.vendor" value="Oracle Corporation"/>
+<property name="java.vm.version" value="24.0.2+12-54"/>
+<property name="jdk.debug" value="release"/>
+<property name="line.separator" value="
+"/>
+<property name="native.encoding" value="Cp1252"/>
+<property name="os.arch" value="amd64"/>
+<property name="os.name" value="Windows 11"/>
+<property name="os.version" value="10.0"/>
+<property name="path.separator" value=";"/>
+<property name="stderr.encoding" value="cp850"/>
+<property name="stdout.encoding" value="cp850"/>
+<property name="sun.arch.data.model" value="64"/>
+<property name="sun.boot.library.path" value="C:\Program Files\Java\jdk-24\bin"/>
+<property name="sun.cpu.endian" value="little"/>
+<property name="sun.cpu.isalist" value="amd64"/>
+<property name="sun.io.unicode.encoding" value="UnicodeLittle"/>
+<property name="sun.java.command" value="lib/junit-platform-console-standalone.jar --class-path bin --scan-class-path --reports-dir reports"/>
+<property name="sun.java.launcher" value="SUN_STANDARD"/>
+<property name="sun.jnu.encoding" value="Cp1252"/>
+<property name="sun.management.compiler" value="HotSpot 64-Bit Tiered Compilers"/>
+<property name="sun.os.patch.level" value=""/>
+<property name="user.country" value="BO"/>
+<property name="user.dir" value="C:\Users\MSI CYBORG 14\profile\aux-2026\sis-211-g2\labs\tp2-lab-6"/>
+<property name="user.home" value="C:\Users\MSI CYBORG 14"/>
+<property name="user.language" value="es"/>
+<property name="user.name" value="MSI CYBORG 14"/>
+<property name="user.script" value=""/>
+<property name="user.timezone" value="America/La_Paz"/>
+<property name="user.variant" value=""/>
+</properties>
+<system-out><![CDATA[
+unique-id: [engine:junit-platform-suite]
+display-name: JUnit Platform Suite
+]]></system-out>
+</testsuite>
